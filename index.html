@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blinkit Clone | Groceries in Minutes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">blink<span>it</span></div>
+      <div class="location">
+        <p>Delivery in <strong>10 minutes</strong></p>
+        <small>Connaught Place, New Delhi</small>
+      </div>
+      <div class="search-wrap">
+        <input
+          type="search"
+          placeholder='Search for "milk", "chips" & more'
+          aria-label="Search products"
+        />
+      </div>
+      <button class="login">Login</button>
+      <button class="cart">My Cart</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1>Groceries delivered in <span>minutes</span></h1>
+          <p>
+            Explore thousands of products from fresh fruits to snacks,
+            beverages, personal care, and household essentials.
+          </p>
+          <button>Start Shopping</button>
+        </div>
+        <div class="hero-cards">
+          <article>
+            <h3>Fresh Fruits</h3>
+            <p>Up to 30% off</p>
+          </article>
+          <article>
+            <h3>Daily Dairy</h3>
+            <p>Delivered chilled</p>
+          </article>
+          <article>
+            <h3>Snacks Store</h3>
+            <p>Get party ready</p>
+          </article>
+          <article>
+            <h3>Household</h3>
+            <p>Essentials in stock</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="categories" id="categories"></section>
+
+      <section class="products">
+        <div class="section-head">
+          <h2>Bestsellers</h2>
+          <a href="#">See all</a>
+        </div>
+        <div class="product-grid" id="products"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Blinkit-inspired demo clone for learning purposes.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
